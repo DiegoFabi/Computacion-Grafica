@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CompuEF/CompuEF.vcxproj" Id="bb723555-919d-4cb6-b383-89fcd1c4fb0e" />
+</Solution>
