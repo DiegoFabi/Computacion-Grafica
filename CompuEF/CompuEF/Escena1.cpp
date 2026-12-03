@@ -286,6 +286,14 @@ void dibujar() {
 	glutSwapBuffers();
 }
 
+// Fundido final
+void salida(int t) {
+	tiempo += 0.012f;
+	giroPlaneta += 0.08f;
+	alfa += 0.015f;
+	if (alfa < 1) glutTimerFunc(8, salida, 0);
+}
+
 // Planeta gira
 void inicio(int t) {
 	tiempo += 0.012f;
